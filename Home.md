@@ -1,3 +1,6 @@
 Welcome to the yori-server wiki!
 
-bk~
+create 
+delete
+put
+get
